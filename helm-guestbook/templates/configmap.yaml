@@ -10,3 +10,4 @@ metadata:
 data:
   {{- if .Values.ui.message }}
   message: {{ .Values.ui.message | quote }}
+  {{- end }}
