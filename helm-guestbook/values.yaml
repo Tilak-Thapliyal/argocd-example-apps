@@ -47,6 +47,3 @@ nodeSelector: {}
 tolerations: []
 
 affinity: {}
-
-ui:
-  message: "temp config map"
